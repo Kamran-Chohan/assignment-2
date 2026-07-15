@@ -1,0 +1,147 @@
+/* --- Global Styles & Resets --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Container limits the maximum newspaper width and draws the outer frame */
+.newspaper-container {
+  max-width: 1200px;
+  width: 100%;
+  border: 2px solid #000000;
+  padding: 0;
+}
+
+/* --- Header Section --- */
+.main-header {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.main-header h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 4.5rem;
+  font-weight: 400;
+}
+
+/* --- Navigation Bar --- */
+.nav-bar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-top: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  padding: 15px 0;
+    text-decoration: unset ;
+     text-decoration: none ;
+}
+a {
+    font-weight: 800;
+    text-decoration: none;
+    color: inherit; /* Optional */
+}
+
+
+.nav-item:hover {
+     opacity: 7;
+    color: rgb(118, 113, 113);
+  font-weight: 800;
+  /* font-size: 1.4rem; */
+  text-transform: capitalize;
+  text-decoration: underline;
+
+}
+
+
+
+
+/* --- Grid Layout for Content --- */
+.grid-content {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr; /* Middle column is slightly wider */
+}
+
+/* --- Article Elements --- */
+.article {
+  padding: 20px;
+}
+
+.article h2 {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.article p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  text-align: justify;
+}
+
+/* Middle Image Config */
+.article-image {
+  width: 200;
+  height: 200px;
+  display: block;
+  margin: 0 auto 15px auto;
+  border: 1px solid #ddd;
+}
+
+/* --- Structural Utility Classes --- */
+.col-span-2 {
+  grid-column: span 2;
+}
+
+.border-left {
+  border-left: 1px solid #000000;
+}
+
+.border-right {
+  border-right: 1px solid #000000;
+}
+
+.border-bottom {
+  border-bottom: 1px solid #000000;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left !important;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+  .grid-content {
+    grid-template-columns: 1fr; /* Stacks everything cleanly on mobile devices */
+  }
+  
+  .col-span-2 {
+    grid-column: span 1;
+  }
+  
+  .border-left, .border-right, .border-bottom {
+    border: none;
+    border-bottom: 1px solid #000000;
+  }
+  
+  .nav-bar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
